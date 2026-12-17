@@ -50,8 +50,7 @@ export function LoginForm() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     if (validateForm()) {
-      console.log('로그인 데이터:', formData)
-      // 여기에 로그인 로직을 추가하세요
+      // 여기에 로그인 로직을 추가하세요 (비밀번호 등 자격증명은 로그에 남기지 않습니다)
     }
   }
 
