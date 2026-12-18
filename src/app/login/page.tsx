@@ -7,12 +7,13 @@ export const metadata: Metadata = {
   description: '계정에 로그인하여 서비스를 이용하세요',
 }
 
+/** 로그인 카드를 화면 중앙에 배치하는 페이지 */
 export default function LoginPage() {
   return (
-    <div className="bg-background flex min-h-screen items-center justify-center px-4 py-12 sm:px-6 lg:px-8">
-      <div className="w-full max-w-md space-y-8">
+    <main className="bg-background flex min-h-svh items-center justify-center p-6 md:p-10">
+      <div className="w-full max-w-sm">
         <LoginForm />
       </div>
-    </div>
+    </main>
   )
 }
